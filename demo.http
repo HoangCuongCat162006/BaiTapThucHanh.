@@ -1,0 +1,17 @@
+### Lượt 1: bắt đầu phiên
+POST http://localhost:8080/api/chat
+Content-Type: application/json
+
+{"message":"Tôi tên An, muốn đặt lịch khám tổng quát ngày 2026-09-10"}
+
+### Lượt 2: dùng conversationId nhận được ở lượt 1
+POST http://localhost:8080/api/chat
+Content-Type: application/json
+
+{"conversationId":"<DÁN_ID_VÀO_ĐÂY>","message":"Tôi muốn khám với bác sĩ phù hợp vào buổi sáng"}
+
+### Lượt 3: hoàn tất thông tin còn thiếu
+POST http://localhost:8080/api/chat
+Content-Type: application/json
+
+{"conversationId":"<DÁN_ID_VÀO_ĐÂY>","message":"Chọn khung 09:00 nhé"}
